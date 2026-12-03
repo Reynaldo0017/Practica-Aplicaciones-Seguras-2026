@@ -3,7 +3,7 @@ import random
 
 
 def huella_de_ficha_ficticia():
-    return hashlib.md5(b"ficha-ficticia-utp").hexdigest()
+    return hashlib.sha256(b"ficha-fictica-utp").hexdigest()
 
 
 def codigo_de_demostracion():
